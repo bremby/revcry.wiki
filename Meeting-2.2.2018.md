@@ -7,3 +7,5 @@
 * crypto book - can I still keep it for now?
 * reversible multiplication with 32-bit int on the extended playground?
   * can bit shifts be replaced by that multiplication without changing the cryptographic properties?
+    * as far as I understand it, they are completely equivalent; let's have bit shift operators in Janus
+* extending Janus even more: pointers (mutable references), macros(common expressions)
