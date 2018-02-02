@@ -10,3 +10,4 @@
     * as far as I understand it, they are completely equivalent; let's have bit shift operators in Janus
 * extending Janus even more: pointers (mutable references), macros (common expressions), bit rotations
 * RC5: key encoding is hard; it may require some crypto analysis on its own, or some complicated code, that will abuse global memory and partially uncall the setup for cleanup
+* next steps?
