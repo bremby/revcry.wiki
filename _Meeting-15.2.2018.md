@@ -8,4 +8,5 @@
   - I think I need to write down the grammar
 ### Questions
 * how to specify Peano numbers as arguments? E.g. executing "plus Z (S Z)" should work
+  - _Turns out the parser is slightly broken._
 
