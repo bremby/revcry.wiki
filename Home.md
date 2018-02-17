@@ -23,25 +23,27 @@
 
 ## Sources
 ### Lightweight crypto
-[Lightweight Cryptography](https://www.cryptolux.org/index.php/Lightweight_Cryptography) (wiki-like source)
-[State of the Art in Lightweight Symmetric Cryptography](https://eprint.iacr.org/2017/511.pdf)
+* [Lightweight Cryptography](https://www.cryptolux.org/index.php/Lightweight_Cryptography) (wiki-like source)
+* [State of the Art in Lightweight Symmetric Cryptography](https://eprint.iacr.org/2017/511.pdf)
 ### Algorithms
-RC5: [The RC5 Encryption Algorithm](http://people.csail.mit.edu/rivest/Rivest-rc5rev.pdf)
+* RC5: [The RC5 Encryption Algorithm](http://people.csail.mit.edu/rivest/Rivest-rc5rev.pdf)
 ### Reversible languages
-Janus:
-[A reversible programming language and its invertible self-interpreter](https://dl.acm.org/citation.cfm?doid=1244381.1244404)
-RFun:
-[Towards a Reversible Functional Language](https://link.springer.com/chapter/10.1007/978-3-642-29517-1_2)
-[Interpretation and programming of the reversible functional language RFUN](https://dl.acm.org/citation.cfm?id=2897345&dl=ACM&coll=DL&CFID=1023439525&CFTOKEN=89380681)
-[presentation on reversibility and RFun](http://www.diku.dk/~robin/papers/nwpt2015_slides.pdf)
-Theseus:
-[Theseus: A high-level language for reversible computing](https://www.cs.indiana.edu/~sabry/papers/theseus.pdf)
+* Janus:
+  * [A reversible programming language and its invertible self-interpreter](https://dl.acm.org/citation.cfm?doid=1244381.1244404)
+* RFun:
+  * [Towards a Reversible Functional Language](https://link.springer.com/chapter/10.1007/978-3-642-29517-1_2)
+  * [Interpretation and programming of the reversible functional language RFUN](https://dl.acm.org/citation.cfm?id=2897345&dl=ACM&coll=DL&CFID=1023439525&CFTOKEN=89380681)
+  * [presentation on reversibility and RFun](http://www.diku.dk/~robin/papers/nwpt2015_slides.pdf)
+* Theseus:
+  * [Theseus: A high-level language for reversible computing](https://www.cs.indiana.edu/~sabry/papers/theseus.pdf)
 ### Other
-[Functional Programming and Security](https://arxiv.org/pdf/1201.5728.pdf)
-[Minimizing garbage size by generating reversible simulations](http://ieeexplore.ieee.org.ep.fjernadgang.kb.dk/document/6424599/)
-[Fundamentals of reversible flowchart languages](https://www-sciencedirect-com.ep.fjernadgang.kb.dk/science/article/pii/S030439751500691X?_rdoc=1&_fmt=high&_origin=gateway&_docanchor=&md5=b8429449ccfc9c30159a5f9aeaa92ffb&ccp=y)
-[Programming Techniques for Reversible Comparison Sorts](https://link.springer.com/chapter/10.1007/978-3-319-26529-2_22)
-
+* [Functional Programming and Security](https://arxiv.org/pdf/1201.5728.pdf)
+* [Minimizing garbage size by generating reversible simulations](http://ieeexplore.ieee.org.ep.fjernadgang.kb.dk/document/6424599/)
+* [Fundamentals of reversible flowchart languages](https://www-sciencedirect-com.ep.fjernadgang.kb.dk/science/article/pii/S030439751500691X?_rdoc=1&_fmt=high&_origin=gateway&_docanchor=&md5=b8429449ccfc9c30159a5f9aeaa92ffb&ccp=y)
+* [Programming Techniques for Reversible Comparison Sorts](https://link.springer.com/chapter/10.1007/978-3-319-26529-2_22)
+* [Snow3G in Haskell](https://blog.srinivasan.biz/software/lte-crypto-safe-stateful-computations-purely-functional-language-haskell)
+* [Public-key cryptography in functional programming context](https://arxiv.org/pdf/1003.1387.pdf)
+* [Retrofitting Linear Types](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf)
 
 ***
 ### Other
