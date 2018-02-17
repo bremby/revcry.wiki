@@ -37,6 +37,8 @@
 * Theseus:
   * [Theseus: A high-level language for reversible computing](https://www.cs.indiana.edu/~sabry/papers/theseus.pdf)
 ### Other
+* [Reversible Computation and Reversible Programming Languages](https://www-sciencedirect-com.ep.fjernadgang.kb.dk/science/article/pii/S1571066110000204?_rdoc=1&_fmt=high&_origin=gateway&_docanchor=&md5=b8429449ccfc9c30159a5f9aeaa92ffb)
+* [Towards Reversible Computation in Erlang](https://arxiv.org/pdf/1608.05521.pdf)
 * [Functional Programming and Security](https://arxiv.org/pdf/1201.5728.pdf)
 * [Minimizing garbage size by generating reversible simulations](http://ieeexplore.ieee.org.ep.fjernadgang.kb.dk/document/6424599/)
 * [Fundamentals of reversible flowchart languages](https://www-sciencedirect-com.ep.fjernadgang.kb.dk/science/article/pii/S030439751500691X?_rdoc=1&_fmt=high&_origin=gateway&_docanchor=&md5=b8429449ccfc9c30159a5f9aeaa92ffb&ccp=y)
@@ -44,6 +46,8 @@
 * [Snow3G in Haskell](https://blog.srinivasan.biz/software/lte-crypto-safe-stateful-computations-purely-functional-language-haskell)
 * [Public-key cryptography in functional programming context](https://arxiv.org/pdf/1003.1387.pdf)
 * [Retrofitting Linear Types](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf)
+* [Reversible Computing: Fundamentals, Quantum Computing, and Applications](http://onlinelibrary.wiley.com.ep.fjernadgang.kb.dk/book/10.1002/9783527633999)
+* Reversible Computing: International workshops
 
 ***
 ### Other
