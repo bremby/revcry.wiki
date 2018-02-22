@@ -49,6 +49,7 @@
 * [Retrofitting Linear Types](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf)
 * [Reversible Computing: Fundamentals, Quantum Computing, and Applications](http://onlinelibrary.wiley.com.ep.fjernadgang.kb.dk/book/10.1002/9783527633999)
 * Reversible Computing: International workshops
+* [Reversible random number generator](https://arxiv.org/pdf/1305.1805v2.pdf)
 
 ***
 ### Other
