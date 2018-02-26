@@ -7,9 +7,9 @@
   - hashing functions
   - stream ciphers
   - more?
-2. implement them in Janus [2-4 weeks]
+2. implement them in Janus [3-6 weeks]
   - note down what's difficult, how the language could be improved, interpreter bugs, programming techniques (e.g. Bennett's trick) any other thoughts
-3. if possible, implement them in RFun [3-6 weeks]
+3. if possible, implement them in RFun [4-8 weeks]
   - note down the same points
   - discuss differences between RFun versions 1, 2 and currently developed 3
 4. look into linear Haskell (Hask-LL) [~3 days]
