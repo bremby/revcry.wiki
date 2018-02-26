@@ -5,8 +5,8 @@
 
 # Block ciphers
 ## SPN
-* AES
-* SPARX
+* AES (common, good enough)
+* SPARX (ARX-based, authored by CryptoLUX people)
 
 ## Feistel
 ### ARX-based
