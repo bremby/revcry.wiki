@@ -8,4 +8,4 @@
   - untested
 ### Questions
 * what now, with Simon and Speck?
-* how's the Janus fix coming?
+* how's the Janus fix coming? (array item in function arguments)
