@@ -1,9 +1,11 @@
 ## Agenda
 ### Progress
 * pre-selected some algorithms
-* started implementing Simon (NSA)
-  - it cannot be implemented reversibly without resorting to Bennett's trick.
+* implemented encipher function from Simon (NSA), key expansion is not done yet
+  - it was a bit tricky at first, but that was just my poor understanding
+  - untested
+* implemented Speck (NSA)
+  - untested
 ### Questions
-* what is the GF(2)^n in the Simon/Speck paper?
-  - A: _I'm guessing Galois Field_
-* what does the fact about Simon tell us?
+* what now, with Simon and Speck?
+* how's the Janus fix coming?
