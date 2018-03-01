@@ -9,8 +9,9 @@
   - untested
 ### Questions
 * what now, with Simon and Speck?
+  - A: _Come up of the outline of the final report. Think of the side channel attacks possible on the implementation of crypto algorithms and discuss it. See Ken's sources below._
 * how's the Janus fix coming? (array item in function arguments)
-
+  - A: _It should be ready._
 ---
 
 * *Ken:*
