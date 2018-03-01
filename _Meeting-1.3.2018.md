@@ -10,3 +10,9 @@
 ### Questions
 * what now, with Simon and Speck?
 * how's the Janus fix coming? (array item in function arguments)
+
+---
+
+* *Ken:*
+  - [HACL* is a formally verified cryptographic library in F*](https://github.com/mitls/hacl-star)
+  - HACL* is [used in Firefox 57+](https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/)
