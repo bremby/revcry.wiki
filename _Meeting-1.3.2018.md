@@ -16,3 +16,4 @@
 * *Ken:*
   - [HACL* is a formally verified cryptographic library in F*](https://github.com/mitls/hacl-star)
   - HACL* is [used in Firefox 57+](https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/)
+  - Paper presented at ICFP'17: [Verified Low-Level Programming Embedded in F*](https://arxiv.org/abs/1703.00053)
