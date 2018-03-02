@@ -54,6 +54,7 @@
 * [Reversible Computing: Fundamentals, Quantum Computing, and Applications](http://onlinelibrary.wiley.com.ep.fjernadgang.kb.dk/book/10.1002/9783527633999)
 * Reversible Computing: International workshops
 * [Reversible random number generator](https://arxiv.org/pdf/1305.1805v2.pdf)
+* [Randomness Requirements for Security](https://tools.ietf.org/html/rfc4086#section-6.1.3)
 
 ***
 ### Other
