@@ -1,0 +1,14 @@
+- intro to / motivation for lightweight crypto
+- weaknesses, def. of information leakage
+  - theoretical
+  - practical (implementation-specific), digital only
+    - state leakage + examples
+    - cache-based leakage + examples(?) (see https://project-everest.github.io/assets/vale2017.pdf for explanation)
+    - timing-based leakage - dependent on Jana / Janus interpreter and lower levels
+- couple algorithms in Janus
+  - is Jana safe?
+- some algorithms in RFun, reversible subset of Haskell, and/or linear Haskell (?)
+- discussing the programming itself, tricks, methodologies
+  - do the tricks have any effects on cryptography?
+  - reversibility prevents state leakage
+- reversible language design discussion
