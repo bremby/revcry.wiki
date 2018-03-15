@@ -57,6 +57,8 @@
 * Reversible Computing: International workshops
 * [Reversible random number generator](https://arxiv.org/pdf/1305.1805v2.pdf)
 * [Randomness Requirements for Security](https://tools.ietf.org/html/rfc4086#section-6.1.3)
+* [CFP for Reversible Computation Conference](http://www.reversible-computation.org/2018/images/rc2018_cfp.pdf)
+* [PhD dissertation, Design of Reversible Computing Systems](http://www.diku.dk/forskning/phd-studiet/phd/PhDThesis_VladlenaGorbunova_2010_part1.pdf/Dissertation_public.pdf/) (note the perfect link.)
 
 ***
 ### Other
