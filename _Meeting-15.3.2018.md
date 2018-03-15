@@ -9,3 +9,4 @@
 * similarly about power consumption
   - what makes the power consumption differ depending on the input in real irreversible CPUs?
   - can the same problem exist in a reversible CPU?
+* implementing chacha20 could help us understand F*/HACL* better. Perhaps.
