@@ -18,7 +18,7 @@
 6. search through literature for more sources [~2 weeks]
 
 ### Also to do:
-- read the book
+[X] read the book
 
 ## Meetings
 * [[Meeting 02.2.2018|_Meeting-2.2.2018]]
