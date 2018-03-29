@@ -28,7 +28,7 @@
 * [[Meeting 08.3.2018|_Meeting-8.3.2018]]
 * [[Meeting 15.3.2018|_Meeting-15.3.2018]]
 * [[Meeting 20.3.2018|_Meeting-20.3.2018]]
-* [[Meeting 29.3.2018|_Meeting-29.3.2018]]
+* [[~~Meeting 29.3.2018~~|_Meeting-29.3.2018]]
 
 ## Sources
 ### Lightweight crypto
