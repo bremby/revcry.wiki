@@ -10,8 +10,10 @@
   - co-implement (with Michael) rotations as a binary operator in Janus/Jana - may be difficult due to rotations in Haskell, unsure about it, but it looks like Haskell doesn't support it natively, the code is commented out
   - co-implement (with Michael) unsigned ints as a type - may be difficult, Jana assumes Int whenever possible
   - ignore them for now (leave the code broken)
+  - A: _add types and operators and document it in the thesis._
 * I think there are 3 things I need to do before we submit the application for the conference paper:
   - [X] ~~implement Chacha20, because I think that should be the algorithm to compare between implementations~~
   - [X] ~~work on the actual paper text for submission~~ (done until meeting, needs criticizing)
   - [ ] evaluate translation to Vale, as discussed previously.
+    - A: _manually implement some algorithm(s) in Vale and see how it goes._
 
