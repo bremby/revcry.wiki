@@ -40,6 +40,7 @@
 ### Reversible languages
 * Janus:
   * [A reversible programming language and its invertible self-interpreter](https://dl.acm.org/citation.cfm?doid=1244381.1244404)
+  * [Clean Translation of an Imperative Reversible Programming Language](https://link.springer.com/chapter/10.1007/978-3-642-19861-8_9)
 * RFun:
   * [Towards a Reversible Functional Language](https://link.springer.com/chapter/10.1007/978-3-642-29517-1_2)
   * [Interpretation and programming of the reversible functional language RFUN](https://dl.acm.org/citation.cfm?id=2897345&dl=ACM&coll=DL&CFID=1023439525&CFTOKEN=89380681)
