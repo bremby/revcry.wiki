@@ -1,0 +1,7 @@
+## Agenda
+### Progress
+* As is tradition, I am still failing with Vale. I tried to understand how to use it for several hours, wrote a question on their issue tracker and gave up in frustration. Did not receive a reply.
+* Moving on with Janus, testing my code and submitting issues for found problems within Jana.
+### Questions
+* Is it time to give up on Vale?
+  - I feel bad for suggesting this, as I've spent plenty of time on that already. But it's been a month since my first complaints with very little progress. I don't know how to use it, there is no documentation, not even a help page is implemented within the tool, the code is dense and unreadable, and its's killing my motivation.
