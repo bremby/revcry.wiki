@@ -8,4 +8,6 @@
 
 ---
 
-* [What you get is what you C](http://www.cl.cam.ac.uk/~rja14/Papers/whatyouc.pdf) by L. Simon, D. Chisnall and R. Anderson see also [Laurent Simon's webpage](https://sites.google.com/view/laurent-simon) for slides and code
+* [What you get is what you C](http://www.cl.cam.ac.uk/~rja14/Papers/whatyouc.pdf) by L. Simon, D. Chisnall and R. Anderson see also [Laurent Simon's webpage](https://sites.google.com/view/laurent-simon) for slides and code. 
+  
+  Independently of the compiler plug-ins from the WGIWYC project, there is also [Secretgrind](https://github.com/lmrs2/secretgrind): a Valgrind analysis tool to detect secrets in memory, which we might be able to use as testing rather than verification.
