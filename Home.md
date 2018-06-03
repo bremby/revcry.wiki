@@ -2,7 +2,7 @@
 
 ## Examples
 
-After installing Jana, try interpreting the Chacha20.janus file.
+After installing Jana, try interpreting the Chacha20.janus file. TEA.janus is also functional. Other algorithms are being prepared; they require re-implementing due to recent changes in Jana.
 
 ## Meetings
 * [[Meeting 02.2.2018|_Meeting-2.2.2018]]
