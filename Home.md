@@ -21,7 +21,8 @@ After installing Jana, try interpreting the Chacha20.janus file. TEA.janus is al
 * [[Meeting 16.5.2018|_Meeting-16.5.2018]]
 * [[Meeting 23.5.2018|_Meeting-23.5.2018]]
 * [[Meeting 30.5.2018|_Meeting-30.5.2018]]
-* [[Meeting 06.6.2018|_Meeting-6.5.2018]]
+* [[Meeting 06.6.2018|_Meeting-6.6.2018]]
+* [[Meeting 20.6.2018|_Meeting-20.6.2018]]
 
 ## Sources
 ### Lightweight crypto
